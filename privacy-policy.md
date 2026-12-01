@@ -1,58 +1,63 @@
-# Política de privacidad de Daditos
+# Privacy Policy for Little Dice: Dice Game
 
-Última actualización: 3 de noviembre de 2026  
-Contacto: appsgpg@gmail.com
+Last updated: December 1, 2026
 
-## Datos almacenados en tu dispositivo
+Developer: **Apps gpg**  
+Contact: **appsgpg@gmail.com**  
+Android application ID: **com.appsgpg.daditosdice**
 
-Daditos guarda nombres y colores de jugadores, puntuaciones y fechas de partidas, reglas personalizadas y preferencias en el almacenamiento privado de la aplicación en tu dispositivo.
+This privacy policy applies to **Little Dice: Dice Game**, developed and published by **Apps gpg**. Depending on the language, the app may also appear as **Little Dice, Daditos, Dauets, Petits dés, Dadini, or Würfelchen**. These names refer to the same Android application.
 
-Estos datos se utilizan para reanudar partidas y mostrar el historial, las estadísticas y los logros. No necesitas crear una cuenta online.
+## Data stored on your device
 
-Daditos no envía estos datos al desarrollador ni incorpora publicidad, analítica o herramientas de seguimiento.
+The app stores player names and colours, game scores and dates, custom rules, and preferences in its private storage on your device.
 
-## Copias de seguridad y resultados compartidos
+This information is used to resume games and display game history, statistics, and achievements. You do not need to create an online account.
 
-Puedes exportar o restaurar manualmente una copia de seguridad en formato JSON mediante el selector de archivos de Android.
+The app does not send this information to Apps gpg and does not include advertising, analytics, or tracking tools.
 
-Las copias incluyen nombres y partidas y no están cifradas por Daditos. Tú eliges dónde guardarlas. Si eliges un proveedor de almacenamiento en la nube, se aplica su propia política de privacidad.
+## Backups and shared results
 
-También puedes crear y compartir una imagen del resultado con nombres y puntuaciones. Solo ocurre cuando lo solicitas, mediante la aplicación que elijas.
+You can manually export or restore a JSON backup using the Android file picker.
 
-Las imágenes se guardan temporalmente en la caché de Daditos. Al crear otra imagen, la aplicación elimina las exportaciones de más de un día. Android también puede liberar esa caché.
+Backups include player names and game data and are not encrypted by the app. You choose where to save them. If you choose a cloud storage provider, that provider's privacy policy applies to its handling of the exported file.
 
-## Conservación y eliminación
+You can also create and share a results image containing player names and scores. Sharing takes place only when you request it, through the application you choose. The receiving application handles the shared image under its own terms and privacy policy.
 
-Los datos permanecen almacenados localmente hasta que los elimines.
+Results images are temporarily stored in the app's cache. When you create another image, the app deletes exported images that are more than one day old. Android may also clear this cache.
 
-Puedes borrar partidas y perfiles cuando Daditos lo permite. Archivar un jugador lo oculta sin borrar su historial.
+## Data retention and deletion
 
-Para eliminar todos los datos locales, borra el almacenamiento de Daditos desde los ajustes de Android o desinstala la aplicación.
+Data remains stored locally until you delete it.
 
-Las copias exportadas y las imágenes compartidas deben eliminarse por separado en las ubicaciones o aplicaciones elegidas. Eliminar los datos de Daditos no elimina esas copias externas.
+You can delete games and player profiles using the deletion options available in the app. Archiving a player hides that player without deleting their history.
 
-La copia automática de Android está desactivada. Utiliza la exportación manual para conservar una copia recuperable. Daditos no sincroniza partidas entre dispositivos.
+To delete all local app data, clear the app's storage in Android settings or uninstall the app.
 
-## Permisos
+Exported backups and shared images must be deleted separately from the locations or applications you selected. Deleting the app's data does not delete these external copies.
 
-Daditos utiliza la vibración para proporcionar respuesta háptica opcional, que puedes desactivar en los ajustes de la aplicación.
+Automatic Android backup is disabled. Use manual export if you want to keep a recoverable backup. The app does not synchronise games between devices.
 
-Los archivos se eligen mediante el selector de Android, sin acceso general a tus carpetas.
+## Permissions and file access
 
-## Compra y pago
+The app uses vibration to provide optional haptic feedback, which you can disable in the app's settings.
 
-Google Play gestiona la compra de Daditos según sus propias condiciones y política de privacidad.
+Files are selected through the Android file picker. The app does not request general access to your folders.
 
-Daditos no recibe ni guarda los datos de tu tarjeta y no contiene compras dentro de la aplicación.
+## Purchases and payments
 
-## Privacidad de esta página web
+Google Play handles the purchase of the app under its own terms and privacy policy.
 
-Esta página está alojada en GitHub Pages. GitHub puede tratar datos técnicos de las visitas, como la dirección IP, conforme a su propia [política de privacidad](https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement).
+Apps gpg and the app do not receive or store your payment card details. The app does not contain in-app purchases.
 
-Ese tratamiento corresponde al alojamiento de esta página y es independiente de los datos locales de la aplicación.
+## Privacy of this web page
 
-## Contacto y cambios
+This privacy policy is hosted on GitHub. GitHub may process technical information about visits, such as IP addresses, in accordance with its own [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-Para consultas sobre privacidad, escribe a **appsgpg@gmail.com**.
+This processing relates to hosting this web page and is separate from the data stored locally by the Android application.
 
-Esta política se actualizará si cambia el tratamiento de datos de Daditos. La fecha de actualización aparecerá al principio de esta página.
+## Contact and changes
+
+For privacy questions concerning this app, contact **Apps gpg** at **appsgpg@gmail.com**.
+
+This policy will be updated if the app's data handling changes. The date of the latest update will appear at the beginning of this page.
